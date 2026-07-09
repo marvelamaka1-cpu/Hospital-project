@@ -1,0 +1,3 @@
+Patient ID,Name,Age,Diagnosis,Patient Type,Urgency,Current Status,Age Group,Priority Label
+1,Favour Emeka,32,Malaria,Normal,,admitted,Adult,Routine
+2,Tony Alfred,54,Cancer,Emergency,5.0,admitted,Adult,Critical

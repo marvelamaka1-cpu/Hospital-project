@@ -1,0 +1,21 @@
+patient_id,name,age,diagnosis,patient_type,urgency_level
+1,Chinedu Okafor,45,Stroke,Emergency,5
+2,Adaobi Nwosu,28,Malaria,Normal,
+3,Emeka Eze,62,Heart Attack,Emergency,5
+4,Ngozi Obi,16,Typhoid,Normal,
+5,Kelechi Umeh,37,Ulcer,Normal,
+6,Ifeanyi Okoro,54,Road Accident,Emergency,4
+7,Amaka Ndukwe,23,Malaria,Normal,
+8,Uche Nnamdi,71,Hypertension,Normal,
+9,Chisom Eke,31,Burn Injury,Emergency,4
+10,Obinna Iroha,12,Asthma,Normal,
+11,Blessing Opara,42,Diabetes,Normal,
+12,Kingsley Okeke,67,Cardiac Arrest,Emergency,5
+13,Vivian Nwankwo,29,Migraine,Normal,
+14,Somto Onuoha,35,Appendicitis,Normal,
+15,Chukwuemeka Agu,58,Internal Bleeding,Emergency,5
+16,Mercy Eze,19,Malaria,Normal,
+17,David Onoh,74,Arthritis,Normal,
+18,Kachi Ogbuehi,48,Severe Trauma,Emergency,4
+19,Precious Okafor,8,Pneumonia,Normal,
+20,Ijeoma Ubah,51,Peptic Ulcer,Normal,
